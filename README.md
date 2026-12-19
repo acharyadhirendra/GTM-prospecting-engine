@@ -69,5 +69,5 @@ Send a larger, checked batch, compare scores with replies and adjust the weights
 
 ## About me
 
-Dhirendra Acharya, business student in Kathmandu.
+Dhirendra Acharya, Business student in Kathmandu.
 [Portfolio](https://dhirendracharya.vercel.app) | [LinkedIn](https://www.linkedin.com/in/acharyadhirendra)
