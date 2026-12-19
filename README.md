@@ -17,7 +17,7 @@ When a shopper misspells a word or describes what they want, weak store search c
 ## How it works
 
 1. **Sourcing:** 14 stores found through Google searches.
-2. **Verification:** a Google Apps Script ([check-shopify.js](check-shopify.js)) checks each store's product list, confirms Shopify and counts products. It confirmed 13 stores; one blocked the script (HTTP 403) and I verified it by hand.
+2. **Verification:** a Google Apps Script ([Check_Shopify.js](Check_Shopify.js)) checks each store's product list, confirms Shopify and counts products. It confirmed 13 stores; one blocked the script (HTTP 403) and I verified it by hand.
 3. **Filtering:** stores with fewer than 100 products, and one brand owned by a large company, were removed. 10 stores remained.
 4. **Signal testing:** each store's search was tested with a product word, the same word with one letter missing, and a descriptive sentence. One written rule labeled the results.
 5. **Scoring:** up to 100 points: Shopify 10, catalog size up to 15, typo weakness up to 35, description weakness up to 40.
