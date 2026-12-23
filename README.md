@@ -1,4 +1,4 @@
-# Flomerz Prospecting Engine
+# GTM Prospecting Engine
 
 A small outbound prospecting system built with free tools only: sourcing, verification, scoring, CRM and funnel reporting. It is a self-directed practice project. I used Flomerz, an AI search app for Shopify stores, as my practice company, and I am not affiliated with it.
 
